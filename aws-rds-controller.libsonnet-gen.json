@@ -1,0 +1,10 @@
+{
+  "description": "aws-rds-controller jsonnet library",
+  "groups": "services.k8s.aws",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/aws-controllers-k8s/rds-controller",
+    "crdPath": "helm/crds",
+    "versionLimit": 4
+  }
+}
